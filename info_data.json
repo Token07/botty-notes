@@ -1,23 +1,6 @@
 {
     "recents": [
         "how-long",
-        "custom-data",
-        "rate-limiting",
-        "how-long",
-        "how-long",
-        "how-long",
-        "lang",
-        "how-long",
-        "how-long",
-        "version",
-        "cdragon",
-        "cdragon",
-        "how-long",
-        "how-long",
-        "server-info",
-        "how-long",
-        "how-long",
-        "how-long",
         "how-long",
         "how-long",
         "will-my-app-get-approved-before-gta-6-releases",
@@ -25,7 +8,23 @@
         "bad-bot",
         "403",
         "how-long",
-        "dev-support"
+        "dev-support",
+        "ddragon",
+        "cdragon",
+        "how-long",
+        "how-long",
+        "how-long",
+        "custom-data",
+        "how-long",
+        "cdragon",
+        "custom-data",
+        "how-long",
+        "libraries",
+        "dab",
+        "adab",
+        "adab",
+        "how-long",
+        "how-long"
     ],
     "categories": [
         {
@@ -134,7 +133,7 @@
         },
         {
             "command": "adab",
-            "counter": 27,
+            "counter": 29,
             "message": "<a:adab:599715211288510468>",
             "categoryId": "kappa:358293780107100160"
         },
@@ -218,7 +217,7 @@
         },
         {
             "command": "cdragon",
-            "counter": 389,
+            "counter": 391,
             "message": "cdragon is a community project aimed at fixing the errors in ddragon and providing assets from the game. Join the cdragon discord here https://discord.gg/yNFG5yk\nYou can find raw files (no API) here: https://raw.communitydragon.org/\nYou can find the CDN endpoints here: https://cdn.communitydragon.org/endpoints",
             "categoryId": "%F0%9F%91%AA"
         },
@@ -267,18 +266,18 @@
         {
             "command": "custom-data",
             "message": "League of Legends custom game data is now available through the Riot Games API for applications with RSO. These options do not include tournament realm games (See <#976954581076553769> for esports data)\nOfficial Methods:\n1. Use lol-rso-match-v1 https://developer.riotgames.com/apis#lol-rso-match-v1 you can use this with a RSO token. See pins of <#946641562757107782> for more information on RSO.\n2. Use the Tournament API. This requires specific approval with a production app. You can generate tournament codes then gather data using the callback or getting the game id from the tournament code. This option is made for tournaments only, there have been exceptions but Riot has not been as lenient on giving those out recently.\nTo read about Tournament API:\n<https://developer.riotgames.com/docs/lol#tournament-api>\n<https://developer.riotgames.com/apis#tournament-v5>\nUnofficial Method:\nUsing the <#516802588805431296> . This requires you to run a program on a player's computer that participated in the game (match history does not show for spectators). You will need to build your own application and upload the match files to your server using your application or manually. The LCU is not an officially supported resource so documentation isn't as readily available.\nTo read about the LCU:\n<https://hextechdocs.dev/getting-started-with-the-lcu-api/>\n<https://swagger.dysolix.dev/lcu/#/Plugin%20lol-match-history/GetLolMatchHistoryV1ProductsLolByPuuidMatches>\n<https://swagger.dysolix.dev/lcu/#/Plugin%20lol-match-history/GetLolMatchHistoryV1GamesByGameId>\n<https://swagger.dysolix.dev/lcu/#/Plugin%20lol-match-history/GetLolMatchHistoryV1GameTimelinesByGameId>",
-            "counter": 133,
+            "counter": 135,
             "categoryId": "%E2%84%B9"
         },
         {
             "command": "dab",
-            "counter": 179,
+            "counter": 180,
             "message": "<:dab:499726833890230273>",
             "categoryId": "kappa:358293780107100160"
         },
         {
             "command": "ddragon",
-            "counter": 425,
+            "counter": 426,
             "message": "https://ddragon.leagueoflegends.com/cdn/dragontail-{ddragonVersion}.tgz",
             "categoryId": "%F0%9F%94%97"
         },
@@ -422,8 +421,8 @@
         },
         {
             "command": "how-long",
-            "counter": 587,
-            "message": "Expect **GTA 6 to be released first** before getting an application review.\nTicket response times may be slightly shorter, but are still at least several months out.\n*If your app status is listed as `unverified` in the developer portal it will **not** be reviewed.*\n\nNotes:\n* If you have edited your application before approval, it will return you to the end of the queue.\n* The Admins and Gurus are not Riot employees and cannot help you with escalating a review.\n* If you applied for Riftbound, Riot does not appear to be accepting or rejecting applications at this time.",
+            "counter": 598,
+            "message": "Expect **an eternity** before getting an application review.\nTicket response times may be slightly shorter, but are still at least several months out.\n-# (really, as far as we know the queue has not moved in a long time)\n*If your app status is listed as `unverified` in the developer portal it will **not** be reviewed.*\n\nNotes:\n* If you have edited your application before approval, it will return you to the end of the queue.\n* The Admins and Gurus are not Riot employees and cannot help you with escalating a review.\n* If you applied for Riftbound, Riot does not appear to be accepting or rejecting applications at this time.",
             "categoryId": "kappa:358293780107100160"
         },
         {
@@ -524,7 +523,7 @@
         },
         {
             "command": "libraries",
-            "counter": 9,
+            "counter": 10,
             "message": "Use !libs <your language here> to get a list of libraries made for your language. For example, !libs python.",
             "categoryId": "%E2%84%B9"
         },
