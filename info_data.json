@@ -3,26 +3,32 @@
         "how-long",
         "how-long",
         "how-long",
-        "will-my-app-get-approved-before-gta-6-releases",
         "how-long",
-        "bad-bot",
-        "403",
         "how-long",
-        "dev-support",
-        "ddragon",
-        "cdragon",
+        "400",
+        "champion",
         "how-long",
         "how-long",
         "how-long",
-        "custom-data",
         "how-long",
-        "cdragon",
-        "custom-data",
         "how-long",
-        "libraries",
+        "how-long",
+        "400",
+        "how-long",
+        "how-long",
+        "how-long",
+        "how-long",
+        "how-long",
+        "how-long",
+        "how-long",
         "dab",
-        "adab",
-        "adab",
+        "dab",
+        "da",
+        "how-long",
+        "how-long",
+        "lol-match-retention",
+        "how-long",
+        "how-long",
         "how-long",
         "how-long"
     ],
@@ -67,7 +73,7 @@
         },
         {
             "command": "400",
-            "counter": 163,
+            "counter": 165,
             "message": "**__400 - Bad Request__**: If you're getting this message, you've most likely entered an incorrect PUUID.\nApplications are given a unique encryption on all PUUIDs. If you looked up a player on a different key you will need to use the same method to get the ID on the different application.\ntldr: IF YOU TRY TO USE A PUUID OBTAINED WITH A DIFFERENT KEY THAN THE ONE IT WAS OBTAINED WITH IT WONT WORK",
             "categoryId": "429:453058143694487554"
         },
@@ -241,7 +247,7 @@
         },
         {
             "command": "champion",
-            "counter": 402,
+            "counter": 403,
             "message": "Here is a JSON containing all champion data for patch {ddragonVersion}: <http://ddragon.leagueoflegends.com/cdn/{ddragonVersion}/data/en_US/champion.json>\nHere are a couple of Javascript helper functions to get up to date champion info (using latest patch, with translation options and examples): <https://gist.github.com/Querijn/5fe4b9f65a1236b98ead0bc39ab155ad>",
             "categoryId": "%F0%9F%94%97"
         },
@@ -271,7 +277,7 @@
         },
         {
             "command": "dab",
-            "counter": 180,
+            "counter": 182,
             "message": "<:dab:499726833890230273>",
             "categoryId": "kappa:358293780107100160"
         },
@@ -421,8 +427,8 @@
         },
         {
             "command": "how-long",
-            "counter": 599,
-            "message": "Expect **an eternity** before getting an application review.\n-# (as far as we know the queue has not moved in months)\nTicket response times may be slightly shorter, but are still at least several months out.\n*If your app status is listed as `unverified` in the developer portal it will **not** be reviewed.*\n\nNotes:\n* If you have edited your application before approval, it will return you to the end of the queue.\n* The Admins and Gurus are not Riot employees and cannot help you with escalating a review.\n* If you applied for Riftbound, Riot does not appear to be accepting or rejecting applications at this time.",
+            "counter": 622,
+            "message": "Expect **an eternity** before getting an application review.\n-# (as far as we know the queue has not moved in months)\nTicket response times may be slightly shorter than an eternity\n*If your app status is listed as `unverified` in the developer portal it will **not** be reviewed.*\n\nNotes:\n* If you have edited your application before approval, it will return you to the end of the queue.\n* The Admins and Gurus are not Riot employees and cannot help you with escalating a review.\n* If you applied for Riftbound, Riot does not appear to be accepting or rejecting applications at this time.",
             "categoryId": "kappa:358293780107100160"
         },
         {
@@ -547,7 +553,7 @@
         },
         {
             "command": "lol-match-retention",
-            "counter": 99,
+            "counter": 100,
             "message": "Match data is retained for 2 years, match timelines for 1 year. A player's match list will only show up to the last 1000 matches played. Non-public games (customs, practice tool etc.) including restricted modes like ARAM:Mayhem and Classic count towards the 1000 match limit so it may never hold exactly 1000. Games exceeding the limit but not exceeding the retention period will only be accessible through the match list of another player that participated in the game, or directly by the match id.",
             "categoryId": "%E2%84%B9"
         },
