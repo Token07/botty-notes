@@ -528,8 +528,8 @@
         },
         {
             "command": "libs",
-            "counter": 108,
-            "message": "Did you mean `!libs`?",
+            "counter": 109,
+            "message": "Did you mean `/libs`?",
             "categoryId": "%E2%84%B9"
         },
         {
