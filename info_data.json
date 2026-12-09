@@ -420,8 +420,8 @@
         },
         {
             "command": "how-long",
-            "counter": 657,
-            "message": "Riot is currently working through the app queue backlog, but there is no ETA (read: some time between Soon:tm: and an eternity). Please do not submit support tickets or GitHub issues asking about the status of your app. Read the announcement at <https://developer.riotgames.com/devrel-update-december-2026.html> for more details.\n*If your app status is listed as `unverified` in the developer portal it will **not** be reviewed. (Pending is good)*\n\nNotes:\n* If you have edited your application before approval, it will return you to the end of the queue.\n* The Admins and Gurus are not Riot employees and cannot help you with escalating a review.\n* If you applied for Riftbound, Riot does not appear to be accepting or rejecting applications at this time.",
+            "counter": 658,
+            "message": "Riot is currently working through the app queue backlog, but there is no ETA (read: some time between Soon:tm: and an eternity). Please do not submit support tickets or GitHub issues asking about the status of your app. Read the announcement at <https://developer.riotgames.com/devrel-update-december-2026.html> for more details.\n*If your app status is listed as `unverified` in the developer portal it will **not** be reviewed. (Pending is good)*\n\nNotes:\n* If you have edited your application before approval, it will return you to the end of the queue.\n* The Admins and Gurus are not Riot employees and cannot help you with escalating a review.\n* If you applied for Riftbound before 2026-12-09, your application has likely been reviewed.",
             "categoryId": "kappa:358293780107100160"
         },
         {
