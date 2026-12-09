@@ -5,32 +5,25 @@
         "how-long",
         "how-long",
         "how-long",
-        "400",
-        "champion",
         "how-long",
         "how-long",
         "how-long",
         "how-long",
         "how-long",
         "how-long",
-        "400",
+        "libs",
+        "perks",
+        "perks",
         "how-long",
         "how-long",
         "how-long",
         "how-long",
         "how-long",
-        "how-long",
-        "how-long",
-        "dab",
-        "dab",
-        "da",
-        "how-long",
-        "how-long",
-        "lol-match-retention",
-        "how-long",
-        "how-long",
-        "how-long",
-        "how-long"
+        "24",
+        "dont-mention-rioters",
+        "rule-5",
+        "rule-5",
+        "dont-mention-rioters"
     ],
     "categories": [
         {
@@ -223,7 +216,7 @@
         },
         {
             "command": "cdragon",
-            "counter": 391,
+            "counter": 392,
             "message": "cdragon is a community project aimed at fixing the errors in ddragon and providing assets from the game. Join the cdragon discord here https://discord.gg/yNFG5yk\nYou can find raw files (no API) here: https://raw.communitydragon.org/\nYou can find the CDN endpoints here: https://cdn.communitydragon.org/endpoints",
             "categoryId": "%F0%9F%91%AA"
         },
@@ -320,7 +313,7 @@
         {
             "command": "dont-mention-rioters",
             "message": "Rule 5. Please do not mention or DM individual Rioters for help (unless advised to). Instead, ask in one of the public channels for assistance as it will get more exposure there (More 👀 will see it) and you will probably receive an answer faster. Note: This rule does not apply to Gurus, and Rioters.",
-            "counter": 182,
+            "counter": 185,
             "categoryId": "TuxHammer:358298723035643905"
         },
         {
@@ -427,8 +420,8 @@
         },
         {
             "command": "how-long",
-            "counter": 622,
-            "message": "Expect **an eternity** before getting an application review.\n-# (as far as we know the queue has not moved in months)\nTicket response times may be slightly shorter than an eternity\n*If your app status is listed as `unverified` in the developer portal it will **not** be reviewed.*\n\nNotes:\n* If you have edited your application before approval, it will return you to the end of the queue.\n* The Admins and Gurus are not Riot employees and cannot help you with escalating a review.\n* If you applied for Riftbound, Riot does not appear to be accepting or rejecting applications at this time.",
+            "counter": 657,
+            "message": "Riot is currently working through the app queue backlog, but there is no ETA (read: some time between Soon:tm: and an eternity). Please do not submit support tickets or GitHub issues asking about the status of your app. Read the announcement at <https://developer.riotgames.com/devrel-update-december-2026.html> for more details.\n*If your app status is listed as `unverified` in the developer portal it will **not** be reviewed. (Pending is good)*\n\nNotes:\n* If you have edited your application before approval, it will return you to the end of the queue.\n* The Admins and Gurus are not Riot employees and cannot help you with escalating a review.\n* If you applied for Riftbound, Riot does not appear to be accepting or rejecting applications at this time.",
             "categoryId": "kappa:358293780107100160"
         },
         {
@@ -476,7 +469,7 @@
         {
             "command": "just-ask",
             "message": "If you're having an issue and need help with something, just post your problem in the relevant channel (don't bother asking if somebody can help you first). This should decrease the time it takes for you to get the help you need.",
-            "counter": 177,
+            "counter": 179,
             "categoryId": "TuxHammer:358298723035643905"
         },
         {
@@ -535,7 +528,7 @@
         },
         {
             "command": "libs",
-            "counter": 107,
+            "counter": 108,
             "message": "Did you mean `!libs`?",
             "categoryId": "%E2%84%B9"
         },
@@ -643,7 +636,7 @@
         },
         {
             "command": "perks",
-            "counter": 166,
+            "counter": 170,
             "message": "Rune list: http://ddragon.leagueoflegends.com/cdn/{ddragonVersion}/data/en_US/runesReforged.json\nRune icons: the icon field for each rune is relative to https://ddragon.leagueoflegends.com/cdn/img/ (e.g. https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Domination/Electrocute/Electrocute.png)\nUsing CDragon, there's this file that contains more in-depth information:\nhttp://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/perks.json",
             "categoryId": "%E2%84%B9"
         },
@@ -686,7 +679,7 @@
         {
             "command": "rate-limiting",
             "message": "<https://developer.riotgames.com/docs/portal#web-apis_rate-limiting>\nYou must always respect the __**lowest**__ rate limit you have out of all limits.\n**Application Rate Limits**\nThese rate limits are per region and effect all methods for this region. Platform and regional routing are different \"regions\".\nRule of thumb for this is per *subdomain* this means *na1* is different app limits from *americas* and *euw1* etc.\nThe base limits are 20 requests every 1 second and 100 requests every 2 minutes and you can request higher limits in a production application by submitting a ticket and explaining your needs after utilizing your limit.\n**Method Rate Limits**\nEach endpoint has a rate limit. You can see your method limits by going to the developer portal and going to your apps page.\nAs noted above your method limit may be above your application limit, you still need to respect the application limit.\nIt is per endpoint this means ``/riot/account/v1/accounts/by-puuid/{puuid}`` is a different method than ``/riot/account/v1/accounts/by-riot-id/{gameName}/{tagLine}``\n**Service Rate Limits/Other Limits**\nThese are limits that are set by riot for their services. You have no control over these limits. You will get a ``X-Rate-Limit-Type: service``for service limits and no ``X-Rate-Limit-Type`` header in the response for other rate limits. They both normally reset quickly and you usually can just retry the request and it will be successful. These will not have a ``Retry-After`` header meaning you cannot know when they will resolve.",
-            "counter": 84,
+            "counter": 86,
             "categoryId": "%F0%9F%94%97"
         },
         {
@@ -721,7 +714,7 @@
         },
         {
             "command": "roles",
-            "counter": 170,
+            "counter": 172,
             "message": "The algorithm used to calculate the ``role`` and ``lane`` values often generates incorrect values, use ``teamPosition`` and ``individualPosition`` instead.\n> Both individualPosition and teamPosition are computed by the game server and are different versions of the most likely position played by a player. The individualPosition is the best guess for which position the player actually played in isolation of anything else. The teamPosition is the best guess for which position the player actually played if we add the constraint that each team must have one top player, one jungle, one middle, etc. Generally the recommendation is to use the teamPosition field over the individualPosition field.",
             "categoryId": "%E2%84%B9"
         },
@@ -745,7 +738,7 @@
         },
         {
             "command": "rule-5",
-            "counter": 19,
+            "counter": 22,
             "message": "dont dm rioters.",
             "categoryId": "TuxHammer:358298723035643905"
         },
@@ -913,7 +906,7 @@
         },
         {
             "command": "will-my-app-get-approved-before-gta-6-releases",
-            "counter": 2,
+            "counter": 3,
             "message": "It is highly unlikely your app is approved before GTA 6 releases.",
             "categoryId": "kappa:358293780107100160"
         },
