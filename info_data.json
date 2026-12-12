@@ -2,15 +2,6 @@
     "recents": [
         "how-long",
         "how-long",
-        "how-long",
-        "how-long",
-        "how-long",
-        "how-long",
-        "how-long",
-        "how-long",
-        "how-long",
-        "how-long",
-        "how-long",
         "libs",
         "perks",
         "perks",
@@ -23,7 +14,16 @@
         "dont-mention-rioters",
         "rule-5",
         "rule-5",
-        "dont-mention-rioters"
+        "dont-mention-rioters",
+        "dont-mention-rioters",
+        "how-long",
+        "how-long",
+        "knife",
+        "knife",
+        "how-long",
+        "how-long",
+        "issues",
+        "perks"
     ],
     "categories": [
         {
@@ -313,7 +313,7 @@
         {
             "command": "dont-mention-rioters",
             "message": "Rule 5. Please do not mention or DM individual Rioters for help (unless advised to). Instead, ask in one of the public channels for assistance as it will get more exposure there (More 👀 will see it) and you will probably receive an answer faster. Note: This rule does not apply to Gurus, and Rioters.",
-            "counter": 185,
+            "counter": 186,
             "categoryId": "TuxHammer:358298723035643905"
         },
         {
@@ -420,7 +420,7 @@
         },
         {
             "command": "how-long",
-            "counter": 658,
+            "counter": 662,
             "message": "Riot is currently working through the app queue backlog, but there is no ETA (read: some time between Soon:tm: and an eternity). Please do not submit support tickets or GitHub issues asking about the status of your app. Read the announcement at <https://developer.riotgames.com/devrel-update-december-2026.html> for more details.\n*If your app status is listed as `unverified` in the developer portal it will **not** be reviewed. (Pending is good)*\n\nNotes:\n* If you have edited your application before approval, it will return you to the end of the queue.\n* The Admins and Gurus are not Riot employees and cannot help you with escalating a review.\n* If you applied for Riftbound before 2026-12-09, your application has likely been reviewed.",
             "categoryId": "kappa:358293780107100160"
         },
@@ -450,7 +450,7 @@
         },
         {
             "command": "issues",
-            "counter": 214,
+            "counter": 215,
             "message": "https://github.com/RiotGames/developer-relations/issues",
             "categoryId": "%F0%9F%94%97"
         },
@@ -474,7 +474,7 @@
         },
         {
             "command": "knife",
-            "counter": 35,
+            "counter": 37,
             "message": "🔪",
             "categoryId": "kappa:358293780107100160"
         },
@@ -636,7 +636,7 @@
         },
         {
             "command": "perks",
-            "counter": 170,
+            "counter": 171,
             "message": "Rune list: http://ddragon.leagueoflegends.com/cdn/{ddragonVersion}/data/en_US/runesReforged.json\nRune icons: the icon field for each rune is relative to https://ddragon.leagueoflegends.com/cdn/img/ (e.g. https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Domination/Electrocute/Electrocute.png)\nUsing CDragon, there's this file that contains more in-depth information:\nhttp://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/perks.json",
             "categoryId": "%E2%84%B9"
         },
@@ -902,12 +902,6 @@
             "command": "whalecome",
             "counter": 4,
             "message": "'Sup newcomer.\nI'm Botty, but you can call me ThEGuRuOfD00mx3.\nSo uh >_< i just wanted to let you know that like, uh, asking for Valorant access is not okay in here, okay? uwu\nAnyways, have a great time here and i hope to see you soon!! x3\nHugs and love, Botty",
-            "categoryId": "kappa:358293780107100160"
-        },
-        {
-            "command": "will-my-app-get-approved-before-gta-6-releases",
-            "counter": 3,
-            "message": "It is highly unlikely your app is approved before GTA 6 releases.",
             "categoryId": "kappa:358293780107100160"
         },
         {
