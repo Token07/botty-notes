@@ -803,6 +803,12 @@
             "categoryId": "%F0%9F%94%97"
         },
         {
+            "command": "successfully",
+            "counter": 0,
+            "message": "removed will-my-app-get-approved-before-half-life-3 YES",
+            "categoryId": "kappa:358293780107100160"
+        },
+        {
             "command": "summoner-name",
             "counter": 162,
             "message": "> Summoner names were removed on November 20th 2023. League of Legends will now use Riot IDs in their place.\n> -\n> Summoner names have been transitioned out of the API responses starting April 8th 2024.\n> -\n> Use Account-V1 by gameName/tagLine as a replacement for Summoner-V4 by-name endpoint. <https://developer.riotgames.com/apis#account-v1/GET_getByRiotId>\n> -\n> You can use the PUUID from that endpoint with Summoner-V4 by-puuid to get the same summoner information as you were getting before <https://developer.riotgames.com/apis#summoner-v4/GET_getByPUUID>\n> -\n> You can read more about the transition here: <https://www.riotgames.com/en/DevRel/summoner-names-to-riot-id>",
